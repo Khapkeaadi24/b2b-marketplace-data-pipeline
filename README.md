@@ -1,6 +1,6 @@
 # B2B Marketplace Data Engineering Challenge
 
-Complete solution for Slooze take-home challenge - Data collection and EDA for B2B marketplaces.
+Complete solution for Slooze take-home challenge - Data collection and EDA for B2B marketplace.
 
 ## Quick Start
 
